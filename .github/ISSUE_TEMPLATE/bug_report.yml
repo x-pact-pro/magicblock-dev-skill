@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a reproducible skill or server defect
+labels:
+  - bug
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Describe the defect and the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Environment
+      description: OS, Node or Runtime version, and relevant configuration.
