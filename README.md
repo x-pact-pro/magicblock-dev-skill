@@ -1,5 +1,8 @@
 # MagicBlock Dev Skill
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/x-pact-pro/magicblock-dev-skill?style=flat)](https://github.com/x-pact-pro/magicblock-dev-skill/stargazers)
+
 MagicBlock Ephemeral Rollups development skill for AI coding agents. The skill packages MagicBlock-specific patterns (delegation, Magic Actions, cranks, VRF, lamports top-up, commit sponsorship, private payments with swaps, dual-connection architecture) into a reusable workflow that activates automatically when you ask for MagicBlock or Ephemeral Rollups help.
 
 ## Installation
