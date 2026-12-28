@@ -18,21 +18,3 @@ body:
     attributes:
       label: Environment
       description: OS, Node or Runtime version, and relevant configuration.
-*** Add File: /root/worktrees/greenfield/.github/dependabot.yml
-version: 2
-updates:
-  - package-ecosystem: gomod
-    directory: "/"
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 10
-  - package-ecosystem: docker
-    directory: "/"
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 5
-  - package-ecosystem: github-actions
-    directory: "/"
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 5
